@@ -5,43 +5,32 @@
     <body>
         <!-- Disclaimer -->
         <!--{% include disclaimer.html %}-->
+        {% include nav.html %}
 
         <!-- HERO -->
         {% include hero.html %}
 
         <!-- DESTINATION & INFLUENCER HIGHLIGHT -->
-        <section class="section-padding bg-light">
+        <section class="section-padding pb-5" id="destinations">
             {% include destination.html %}
         </section>
 
         <!-- FOR SHOOTERS -->
         <!-- AUDIENCE FEATURES SECTION -->
-        <section id="features" class="my-5 b">
-            <div class="container">
-                <div class="row g-5">
-                    <div class="col-md-6" id="shoot">
-                        {% include shoots.html %}
-                    </div>
-                <!--<div class="row mb-4">
-                    <div class="c text-center vertical-align: middle">
-                        <a
-                        href="https://app.archeryshootfinder.com"
-                        target="_blank"
-                        class="btn btn-danger btn-lg"
-                        >Launch ASFinder PWA-Directory</a
-                        >
-                    </div>
-                </div>-->
-                    <div class="col-md-6" id="venue">
-                        <!-- FOR VENUES -->
-                        {% include venues.html %}
-                    </div>
-
+        <section class="archer-veneu p-5" id="archre-venues">
+            <div class="row">
+                <div class="col me-2">
+                    {% include shoots.html %}
+                </div>
+                <div class="col me-2">
+                    <!-- FOR VENUES -->
+                    {% include venues.html %}
+                </div>
             </div>
         </section>
 
         <!--FOOTER FEEDBACK / WAITLIST -->
-        <section id="join">
+        <section class="feedback" id="feedback">
             {% include feedback.html %}
         </section>
         <footer>

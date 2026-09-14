@@ -1,0 +1,176 @@
+---
+layout: null
+title: Archery Shoot Finder – Never Miss Another Shoot
+description: Discover 3D archery shoots, connect with archers, and explore epic venues near you.
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+
+  <!-- ========== HERO ========== -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-gradient"></div>
+
+    <nav class="nav">
+      <a href="/" class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 2L4 20h4l2-5h4l2 5h4L12 2z"/>
+          <circle cx="12" cy="14" r="1.5" fill="currentColor"/>
+        </svg>
+        ARCHERY SHOOT FINDER
+      </a>
+
+      <div class="nav-center">
+        <a href="#featured">FIND SHOOTS</a>
+        <a href="#venues">VENUES</a>
+        <a href="#archers">ARCHERS</a>
+        <a href="#featured">EVENTS</a>
+        <a href="#">RESOURCES</a>
+        <a href="#">ABOUT</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="#venues" class="nav-link-ghost">♡ For Venues</a>
+        <a href="https://app.archeryshootfinder.com" class="btn btn-login">LOG IN</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Never Miss<br>Another Shoot.</h1>
+      <p class="hero-sub">Discover 3D archery shoots, connect with archers,<br>and explore epic venues near you.</p>
+      <a href="https://app.archeryshootfinder.com" class="btn btn-primary">
+        START FINDING SHOOTS →
+      </a>
+    </div>
+  </header>
+
+  <!-- ========== ARCHERS + VENUES (two panels) ========== -->
+  <section class="dual-panels">
+    <!-- FOR ARCHERS -->
+    <a href="https://app.archeryshootfinder.com" class="panel panel-archers" id="archers">
+      <div class="panel-bg" style="background-image: url('{{ '/assets/images/panel-archers.jpg' | relative_url }}')"></div>
+      <div class="panel-overlay"></div>
+      <div class="panel-content">
+        <span class="panel-label">FOR ARCHERS</span>
+        <h2>Find Your Next Adventure</h2>
+        <p>Search shoots by location, date, discipline, and skill level. Read reviews and connect with fellow archers.</p>
+        <span class="panel-cta">EXPLORE SHOOTS →</span>
+      </div>
+    </a>
+
+    <!-- FOR VENUES -->
+    <a href="https://app.archeryshootfinder.com/venues" class="panel panel-venues" id="venues">
+      <div class="panel-bg" style="background-image: url('{{ '/assets/images/panel-venues.jpg' | relative_url }}')"></div>
+      <div class="panel-overlay"></div>
+      <div class="panel-content">
+        <span class="panel-label">FOR VENUES</span>
+        <h2>Fill Your Range.<br>Build Your Legacy.</h2>
+        <p>List your venue, promote your shoots, and attract more archers to your course.</p>
+        <span class="panel-cta">LIST YOUR VENUE →</span>
+      </div>
+    </a>
+  </section>
+
+  <!-- ========== FEATURED / DESTINATION SHOOTS ========== -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <div class="featured-header">
+        <div>
+          <span class="eyebrow">EVENT SPOTLIGHT</span>
+          <h2>Featured Shoots Worth the Drive</h2>
+        </div>
+        <a href="https://app.archeryshootfinder.com" class="view-all">VIEW ALL EVENTS →</a>
+      </div>
+
+      <div class="featured-grid">
+        <!-- Card 1 -->
+        <article class="event-card">
+          <div class="event-image" style="background-image: url('{{ '/assets/images/shoot-1.jpg' | relative_url }}')"></div>
+          <div class="event-body">
+            <span class="event-type">3D ARCHERY SHOOT</span>
+            <h3>Mountain Challenge Classic</h3>
+            <div class="event-meta">
+              <span>June 14–15, 2024 · Asheville, NC</span>
+              <span class="rating">★ 4.9 <small>(86 reviews)</small></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="event-card">
+          <div class="event-image" style="background-image: url('{{ '/assets/images/shoot-2.jpg' | relative_url }}')"></div>
+          <div class="event-body">
+            <span class="event-type">FIELD & FIT SHOOT</span>
+            <h3>Tall Timber Shootout</h3>
+            <div class="event-meta">
+              <span>June 28–29, 2024 · Bend, OR</span>
+              <span class="rating">★ 4.8 <small>(64 reviews)</small></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="event-card">
+          <div class="event-image" style="background-image: url('{{ '/assets/images/shoot-3.jpg' | relative_url }}')"></div>
+          <div class="event-body">
+            <span class="event-type">3D & TRADITIONAL</span>
+            <h3>High Country Hunter Shoot</h3>
+            <div class="event-meta">
+              <span>July 12–13, 2024 · Bozeman, MT</span>
+              <span class="rating">★ 4.9 <small>(112 reviews)</small></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="/" class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L4 20h4l2-5h4l2 5h4L12 2z"/>
+            <circle cx="12" cy="14" r="1.5" fill="currentColor"/>
+          </svg>
+          ARCHERY SHOOT FINDER
+        </a>
+        <p>Never Miss Another Shoot</p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#">ABOUT US</a>
+        <a href="#">HOW IT WORKS</a>
+        <a href="#">BLOG</a>
+        <a href="#">CONTACT</a>
+        <a href="#">PRIVACY POLICY</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter / X">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

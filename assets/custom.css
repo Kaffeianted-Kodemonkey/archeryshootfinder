@@ -1,204 +1,281 @@
-/* ==========================================================================
-   ARCHERY SHOOT FINDER BRAND STYLESHEET
-   Colors derived directly from the official logo sticker
-   ========================================================================== */
-
-:root {
-  /* Brand Colors */
-  --asf-timber-brown: #4d3824;  /* Deep natural text & primary headers */
-  --asf-target-gold:  #d4ab63;  /* High-visibility accent & main buttons */
-  --asf-sage-teal:    #699e97;  /* Accent icons, badges, and active states */
-  --asf-parchment:    #f9f6ef;  /* Soft cream background fill for light sections */
-  --asf-espresso:     #2b241c;  /* Soft, warm dark tone for footers & text darks */
-
-  /* Typography */
-  --asf-font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-}
-
-
-/* Global Layout Resets */
-body {
-  font-family: var(--asf-font-sans);
-  color: var(--asf-timber-brown);
-  background-color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-}
-/* ==========================================================================
-   LAYOUT FIX: PREVENT HORIZONTAL SCROLLING (OVERFLOW)
-   ========================================================================== */
-
-/* 1. Force the main site container to clip any rogue elements pushing sideways */
-html, body {
-  overflow-x: hidden;
-  width: 100%;
-  position: relative;
-}
-
-/* 2. Fix the Bootstrap carousel inner row breakout space */
-.carousel-inner {
-  overflow: hidden; /* Clips elements trying to push past the slider boundary */
-}
-
-/* 3. Safety reset for columns and rows to prevent layout width calculations from lying */
-.row {
-  --bs-gutter-x: 1.5rem;
-  margin-right: 0 !important;
-  margin-left: 0 !important;
-}
-
-/* --- SECTION BACKGROUNDS --- */
-.bg-light {
-  background-color: var(--asf-parchment) !important;
-}
-
-.custom-footer-bg {
-  background-color: var(--asf-espresso) !important;
-}
-
-/* --- HERO WRAPPER (RESTORED BACKGROUND) --- */
-.hero {
-  background:
-    linear-gradient(rgba(77, 56, 36, 0.65), rgba(43, 36, 28, 0.8)),
-    url("/assets/img/target-shoot.png") center/cover no-repeat;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-}
-
-/* --- TYPOGRAPHY & TEXT OVERRIDES --- */
-h1, h2, h3, h4, h5, h6, .display-4, .display-5 {
-  color: var(--asf-timber-brown);
-  font-weight: 700;
-}
-
-.hero h2, .custom-footer-bg h2, .custom-footer-bg h4 {
-  color: #ffffff !important;
-}
-
-.text-primary {
-  color: var(--asf-timber-brown) !important;
-}
-
-.text-warning {
-  color: var(--asf-target-gold) !important;
-}
-
-.text-muted {
-  color: #706357 !important; /* Soft brown-gray tracking color */
-}
-
-.text-white-50 {
-  color: rgba(249, 246, 239, 0.7) !important;
-}
-
-/* --- BUTTON LAYOUTS --- */
-.btn-primary {
-  background-color: var(--asf-target-gold) !important;
-  border-color: var(--asf-target-gold) !important;
-  color: var(--asf-espresso) !important;
-  font-weight: 700;
-  transition: all 0.25s ease-in-out;
-}
-
-.btn-primary:hover,
-.btn-primary:focus {
-  background-color: var(--asf-timber-brown) !important;
-  border-color: var(--asf-timber-brown) !important;
-  color: #ffffff !important;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
-}
-
-.btn-outline-light {
-  border-color: rgba(254, 254, 254, 0.5);
-  color: #ffffff;
-  transition: all 0.25s ease-in-out;
-}
-
-.btn-outline-light:hover {
-  background-color: #ffffff !important;
-  color: var(--asf-timber-brown) !important;
-  transform: translateY(-2px);
-}
-
-/* --- CARDS & INTERFACE HOVER --- */
-.card-hover {
-  transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.3s ease;
-}
-
-.card-hover:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 30px rgba(77, 56, 36, 0.12) !important;
-}
-
-.card h5.text-primary i {
-  color: var(--asf-sage-teal) !important; /* Sage teal accents on card icons */
-}
-
-hr {
-  border-top: 1px solid rgba(77, 56, 36, 0.12);
-  opacity: 1;
-}
-
-/* --- FORM CONTROL INTERFACE --- */
-.form-control, .form-select {
-  border: 1px solid rgba(77, 56, 36, 0.15);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.form-control:focus, .form-select:focus {
-  border-color: var(--asf-sage-teal);
-  box-shadow: 0 0 0 0.25rem rgba(105, 158, 151, 0.25);
-}
-
-/* --- LOGO STICKER EFFECT --- */
-.drop-shadow {
-  filter: drop-shadow(0px 8px 16px rgba(0, 0, 0, 0.45));
-}
-
-/* Utilities */
-/*.section-padding {
-  padding: 80px 0;
-}*/
-
-.tracking-wider {
-  letter-spacing: 0.08em;
-}
-footer{
-    background-color: var(--asf-sage-teal) ;
-    color: #ffffff;
-    padding: 5px;
-}
-
-/* --- HERO WRAPPER BASE --- */
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  position: relative;
-}
-
-/* 1. Background Image Layer */
-.hero-bg-image {
-  background: url("/assets/img/target-shoot.png") center center/cover no-repeat;
-}
-
-/* 2. Semi-Transparent Opacity Overlay Tinted Across the Entire Background Image */
-.hero-image-overlay {
-  background-color: rgba(0, 0, 0, 0.4); /* Smooth dark tint to soften image elements */
-}
-
-/* 3. Solid Opaque Background Covering the Whole Left Side of the Viewport Canvas */
-@media (min-width: 992px) {
-  .hero-left-sidebar-bg {
-    width: 50vw; /* Extends completely to the left viewport boundary edge */
-    background-color: #1b2e24 !important; /* Solid, 100% opaque Timber Brown background */
+:root{
+    --ink:#17241C;
+    --ink-soft:#2A3B2C;
+    --paper:#F6F1E3;
+    --paper-dim:#EEE6D2;
+    --gold:#E4A335;
+    --gold-deep:#C4831F;
+    --crimson:#C1443B;
+    --blue:#3E6E85;
+    --line: rgba(23,36,28,0.14);
+    --line-light: rgba(246,241,227,0.18);
+    --radius: 6px;
   }
-}
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  h1,h2,h3,.display{
+    font-family:'Big Shoulders Display',sans-serif;
+    font-weight:800;
+    text-transform:none;
+    letter-spacing:0.2px;
+    margin:0;
+  }
+  p{margin:0;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  button, .btn{
+    font-family:'Inter',sans-serif;
+    font-weight:600;
+    font-size:15px;
+    border-radius:999px;
+    padding:14px 26px;
+    border:none;
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+  }
+  .btn-primary{background:var(--gold);color:var(--ink);}
+  .btn-primary:hover{background:#EDB456;}
+  .btn-ghost{background:transparent;color:var(--paper);border:1.5px solid rgba(246,241,227,0.55);}
+  .btn-ghost:hover{border-color:var(--paper);}
 
-/* Stacks into a solid protective color background on mobile screens */
-@media (max-width: 991.98px) {
+  /* ---------- NAV ---------- */
+  nav{
+    background:var(--ink);
+    padding:20px 0;
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;}
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    color:var(--paper);
+    font-family:'Big Shoulders Display',sans-serif;
+    font-weight:800;
+    font-size:22px;
+  }
+  .logo-mark{width:26px;height:26px;flex-shrink:0;}
+  .nav-links{display:flex;gap:34px;align-items:center;}
+  .nav-links a{color:rgba(246,241,227,0.75);font-size:14.5px;font-weight:500;}
+  .nav-links a:hover{color:var(--paper);}
+
+  /* ---------- HERO ---------- */
   .hero {
-    background-color: #1b2e24 !important; /* Fallback opaque backing for mobile rows */
+    background:
+      radial-gradient(circle at 82% 45%, rgba(62,110,133,0)),
+      /* Diagonal gradient shifting from top-left green to bottom-right gold */
+      linear-gradient(135deg, rgba(20, 43, 29, 0.95) 0%, rgba(197, 146, 37, 0.75) 100%),
+      url("/assets/img/Hero-topo-co21-wlogo.jpg") center/cover no-repeat;
+    color: var(--paper);
+    position: relative;
+    overflow: hidden;
+    padding: 76px 0 0;
   }
-}
+
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:20px;
+    align-items:center;
+  }
+  .hero-copy .tag{
+    font-size:14.5px;
+    color:var(--gold);
+    font-weight:600;
+    margin-bottom:18px;
+    display:block;
+  }
+  .hero-copy h1{
+    font-size:clamp(42px,5.6vw,68px);
+    line-height:0.98;
+    color:var(--paper);
+  }
+  .hero-copy h1 .accent{color:var(--gold);}
+  .hero-copy .sub{
+    margin-top:22px;
+    font-size:17.5px;
+    color: rgba(246,241,227,1.0);
+    max-width:440px;
+    line-height:1.6;
+  }
+
+  .hero-cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap;}
+
+  /* topo/target graphic */
+  .hero-art{position:relative;height:480px;}
+  .rings{position:absolute;inset:0;}
+  .pin{
+    position:absolute; top:46%; left:52%; transform:translate(-50%,-50%);
+    width:14px;height:14px;background:var(--gold);border-radius:50%;
+    box-shadow:0 0 0 6px rgba(228,163,53,0.18);
+  }
+  .pin::after{
+    content:'';position:absolute;left:50%;top:-34px;transform:translateX(-50%);
+    width:2px;height:30px;background:var(--gold);opacity:0.5;
+  }
+  .card-float{
+    position:absolute;
+    background:var(--paper);
+    color:var(--ink);
+    border-radius:12px;
+    padding:14px 16px;
+    box-shadow:0 18px 40px rgba(0,0,0,0.35);
+    font-size:13.5px;
+    max-width:190px;
+  }
+  .card-float .t{font-weight:700;font-size:14.5px;margin-bottom:2px;}
+  .card-float .d{color:rgba(23,36,28,0.6);font-size:12.5px;}
+  .card-1{top:8%; right:2%;}
+  .card-2{bottom:6%; left:0%;}
+  .card-1 .dot, .card-2 .dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:6px;}
+
+  /* ---------- MARQUEE STRIP ---------- */
+  .strip{
+    background:var(--gold);
+    color:var(--ink);
+    overflow:hidden;
+    padding:13px 0;
+    border-bottom:1px solid rgba(23,36,28,0.1);
+  }
+  .strip-track{
+    display:flex;
+    gap:40px;
+    white-space:nowrap;
+    font-family:'Big Shoulders Display',sans-serif;
+    font-weight:700;
+    font-size:18px;
+    animation:scroll 26s linear infinite;
+    width:max-content;
+  }
+  .strip-track span{display:flex;align-items:center;gap:40px;}
+  .strip-track .sep{opacity:0.45;font-weight:400;}
+  @keyframes scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  /* ---------- SPOTLIGHT ---------- */
+  .section{padding:96px 0;}
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-bottom:44px;
+    gap:24px;
+    flex-wrap:wrap;
+  }
+  .section-head h2{font-size:clamp(30px,3.4vw,42px);max-width:560px;}
+  .section-head p{color:rgba(23,36,28,0.62);max-width:340px;font-size:15.5px;}
+
+  .spot-grid{
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    grid-template-rows:auto auto;
+    gap:18px;
+  }
+  .spot-card{
+    border-radius:16px;
+    position:relative;
+    overflow:hidden;
+    color:var(--paper);
+    padding:26px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    min-height:230px;
+  }
+  .spot-card.big{grid-row:1 / 3; min-height:478px;}
+  .spot-card .topo{position:absolute;inset:0;opacity:0.5;}
+  .spot-card .badge{
+    align-self:flex-start;
+    background:rgba(246,241,227,0.16);
+    border:1px solid rgba(246,241,227,0.3);
+    padding:5px 12px;
+    border-radius:999px;
+    font-size:12px;
+    font-weight:600;
+    margin-bottom:auto;
+  }
+  .spot-card h3{font-size:24px;margin-top:14px;}
+  .spot-card .loc{font-size:13.5px;color:rgba(246,241,227,0.75);margin-top:6px;}
+  .c-mountain{background:linear-gradient(160deg,#1F3A2E,#152820);}
+  .c-pro{background:linear-gradient(160deg,#8E3129,#5E1C17);}
+  .c-creator{background:linear-gradient(160deg,#B3792A,#7A4F16);}
+  .c-total{background:linear-gradient(160deg,#2E5A4A,#1B382D);}
+
+  /* ---------- SPLIT: archers / venues ---------- */
+  .archer-veneu {
+    background: var(--paper-dim);
+    border-top: 3px solid var(--gold-deep); /* Defines style, width, and color for the top only */
+    border-bottom: 3px solid var(--gold-deep); /* Defines style, width, and color for the top only */
+    padding: 90px 0;
+  }
+
+  /* ---------- FEEDBACK ---------- */
+  .feedback {
+    background: #19402d;
+    border-top: 0px solid var(--gold-deep); /* Defines style, width, and color for the top only */
+    border-bottom: 3px solid var(--gold-deep); /* Defines style, width, and color for the top only */
+    padding: 90px 0;
+  }
+
+  .fb-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:44px;
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:48px;
+  }
+  .fb-left h2{font-size:30px;margin-bottom:14px;}
+  .fb-left p{color:rgba(23,36,28,0.65);font-size:15px;line-height:1.6;margin-bottom:22px;}
+  .fb-phone{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:20px;
+    color:var(--ink);
+    border-bottom:2px solid var(--gold);
+    padding-bottom:4px;
+  }
+  .fb-note{margin-top:16px;font-size:13px;color:rgba(23,36,28,0.5);}
+  .form-row{display:flex;gap:12px;margin-bottom:12px;}
+  .form-field{flex:1;}
+  .form-field label{display:block;font-size:12.5px;font-weight:600;margin-bottom:6px;color:rgba(23,36,28,0.7);}
+  .form-field input, .form-field select, .form-field textarea{
+    width:100%;
+    border:1px solid var(--line);
+    background:var(--paper);
+    border-radius:9px;
+    padding:11px 13px;
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    color:var(--ink);
+  }
+  .form-field textarea{min-height:84px;resize:none;font-family:'Inter',sans-serif;}
+  .submit-row{margin-top:6px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:rgba(246,241,227,0.55);padding:48px 0 30px;font-size:13.5px;}
+  .foot-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:28px;border-bottom:1px solid rgba(246,241,227,0.12);flex-wrap:wrap;gap:16px;}
+  .foot-top .logo{font-size:19px;}
+  .foot-links{display:flex;gap:24px;flex-wrap:wrap;}
+  .foot-bottom{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-art{display:none;}
+    .spot-grid{grid-template-columns:1fr;}
+    .spot-card.big{grid-row:auto;min-height:280px;}
+    .split-grid{grid-template-columns:1fr;}
+    .split-col:first-child{border-right:none;border-bottom:1px solid rgba(246,241,227,0.14);padding-bottom:60px;margin-bottom:60px;}
+    .center-ring{display:none;}
+    .fb-card{grid-template-columns:1fr;}
+    .form-row{flex-direction:column;}
+  }
