@@ -20,6 +20,16 @@
     -webkit-font-smoothing:antialiased;
     line-height:1.5;
   }
+  .text-gold {
+      color: var(--gold);
+  }
+  .text-blue {
+      color: var(--blue);
+  }
+  .text-crimson {
+      color: var(--crimson);
+  }
+
   h1,h2,h3,.display{
     font-family:'Big Shoulders Display',sans-serif;
     font-weight:800;
@@ -50,21 +60,15 @@
 
   /* ---------- NAV ---------- */
   nav{
-    background:var(--ink);
+    background:var(--ink-softs);
     padding:20px 0;
   }
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;}
-  .logo{
-    display:flex;align-items:center;gap:10px;
-    color:var(--paper);
-    font-family:'Big Shoulders Display',sans-serif;
-    font-weight:800;
-    font-size:22px;
+
+  .nav-link{
+      margin-top: 5px;
+      margin-left:5px;
   }
   .logo-mark{width:26px;height:26px;flex-shrink:0;}
-  .nav-links{display:flex;gap:34px;align-items:center;}
-  .nav-links a{color:rgba(246,241,227,0.75);font-size:14.5px;font-weight:500;}
-  .nav-links a:hover{color:var(--paper);}
 
   /* ---------- HERO ---------- */
   .hero {
